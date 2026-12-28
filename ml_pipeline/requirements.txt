@@ -1,0 +1,15 @@
+# Deep Learning Vision Dependencies
+torch==2.6.0  # Or appropriately downgraded based on your previous fixes
+torchvision
+numpy
+pillow
+joblib
+
+# Tabular / Yield Prediction Dependencies
+pandas
+scikit-learn
+xgboost
+
+# Fast API for exposing the models (Optional, for web-integration)
+fastapi
+uvicorn
